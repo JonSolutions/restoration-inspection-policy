@@ -1,0 +1,138 @@
+{
+  "_provenance": {
+    "generator_reproduces_inputs_byte_for_byte": {
+      "h_combo": true,
+      "h_endogenous": true,
+      "h_horizon": true,
+      "h_menu": true,
+      "h_network": true,
+      "public": true
+    },
+    "generator_sha256": "caee3144bde874e673b84e0621590d70d615a3dcf5add1f0b081e55230a081c0",
+    "independent_oracle_sha256": "2bbd5d668e5bc3f45589206070b9b46539e68bc91a30929236ff1ca57cde77e7",
+    "inspection_identity_regression": "h_combo optimum changes when inspection-target identity is preserved: corrected worst_unserved_kwh=43040, weighted_unserved_kwh=703440, weighted_operating_cost=148",
+    "oracle_design": "bottom-up reachable-state DAG; every raw package retained; Edmonds-Karp network flow",
+    "reference_design": "top-down memoized set-valued recursion; duplicate collapse key includes inspection target; Dinic network flow",
+    "reference_solver_sha256": "ce4bb6539f0373426b4acdbf2beeba7fb4b95eaa96c66976d021dcea4fe390e1"
+  },
+  "h_combo": {
+    "objective": {
+      "weighted_operating_cost": 148,
+      "weighted_unserved_kwh": 703440,
+      "worst_unserved_kwh": 43040
+    },
+    "oracle_matches_expected": true,
+    "oracle_reference_byte_equal": true,
+    "oracle_runtime_sec": 8.63,
+    "oracle_stats": {
+      "dag_nodes": 1699,
+      "flow_evals": 323,
+      "max_frontier": 150,
+      "menus": 15,
+      "raw_actions": 4936
+    },
+    "policy_sha256": "f40d64aad6321500c68e9683e8bf10565592f093809378cf5691b0702857e142",
+    "reference_matches_expected": true,
+    "reference_runtime_sec": 10.29
+  },
+  "h_endogenous": {
+    "objective": {
+      "weighted_operating_cost": 191,
+      "weighted_unserved_kwh": 617280,
+      "worst_unserved_kwh": 41680
+    },
+    "oracle_matches_expected": true,
+    "oracle_reference_byte_equal": true,
+    "oracle_runtime_sec": 3.8,
+    "oracle_stats": {
+      "dag_nodes": 1922,
+      "flow_evals": 330,
+      "max_frontier": 57,
+      "menus": 15,
+      "raw_actions": 5741
+    },
+    "policy_sha256": "a39fad08a079c2a70db92a8cd711ecc8437d81b725e2e007d2bf847d67ff32d9",
+    "reference_matches_expected": true,
+    "reference_runtime_sec": 4.64
+  },
+  "h_horizon": {
+    "objective": {
+      "weighted_operating_cost": 120,
+      "weighted_unserved_kwh": 724440,
+      "worst_unserved_kwh": 51800
+    },
+    "oracle_matches_expected": true,
+    "oracle_reference_byte_equal": true,
+    "oracle_runtime_sec": 4.1,
+    "oracle_stats": {
+      "dag_nodes": 2741,
+      "flow_evals": 368,
+      "max_frontier": 314,
+      "menus": 15,
+      "raw_actions": 7907
+    },
+    "policy_sha256": "89d7b53e13434bfb691be4c8a6873afee66e87b2fff5fba6b2854d75d1afbf2b",
+    "reference_matches_expected": true,
+    "reference_runtime_sec": 4.81
+  },
+  "h_menu": {
+    "objective": {
+      "weighted_operating_cost": 56,
+      "weighted_unserved_kwh": 604560,
+      "worst_unserved_kwh": 45920
+    },
+    "oracle_matches_expected": true,
+    "oracle_reference_byte_equal": true,
+    "oracle_runtime_sec": 0.88,
+    "oracle_stats": {
+      "dag_nodes": 278,
+      "flow_evals": 113,
+      "max_frontier": 10,
+      "menus": 6,
+      "raw_actions": 427
+    },
+    "policy_sha256": "2c2484e92bee8274b1c53e2ed15bdda0c1eff887698283d391489440751d8ba9",
+    "reference_matches_expected": true,
+    "reference_runtime_sec": 0.87
+  },
+  "h_network": {
+    "objective": {
+      "weighted_operating_cost": 75,
+      "weighted_unserved_kwh": 575200,
+      "worst_unserved_kwh": 37840
+    },
+    "oracle_matches_expected": true,
+    "oracle_reference_byte_equal": true,
+    "oracle_runtime_sec": 1.21,
+    "oracle_stats": {
+      "dag_nodes": 1411,
+      "flow_evals": 243,
+      "max_frontier": 48,
+      "menus": 15,
+      "raw_actions": 3745
+    },
+    "policy_sha256": "149bf518c4971fdce22b87ecfdbeef0adeffaf08dcc77ca70b9d26f1c805c00c",
+    "reference_matches_expected": true,
+    "reference_runtime_sec": 1.46
+  },
+  "public": {
+    "objective": {
+      "weighted_operating_cost": 102,
+      "weighted_unserved_kwh": 551840,
+      "worst_unserved_kwh": 37760
+    },
+    "oracle_matches_expected": true,
+    "oracle_reference_byte_equal": true,
+    "oracle_runtime_sec": 1.19,
+    "oracle_stats": {
+      "dag_nodes": 1204,
+      "flow_evals": 151,
+      "max_frontier": 22,
+      "menus": 15,
+      "raw_actions": 3694
+    },
+    "policy_sha256": "c5c6efc98d9f3a6a551ed16a0a886170ea75867ec8679ee77ffdb6acafc6c532",
+    "reference_matches_expected": true,
+    "reference_runtime_sec": 1.21
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "h_combo": {
+    "first_feasible": {
+      "menu": [
+        "K0",
+        "K1"
+      ],
+      "objective": {
+        "weighted_operating_cost": 64,
+        "weighted_unserved_kwh": 774240,
+        "worst_unserved_kwh": 49760
+      },
+      "runtime_sec": 0.0536,
+      "same_output": false
+    },
+    "fixed_menu": {
+      "menu": [
+        "K0",
+        "K1"
+      ],
+      "objective": {
+        "weighted_operating_cost": 100,
+        "weighted_unserved_kwh": 750960,
+        "worst_unserved_kwh": 47200
+      },
+      "runtime_sec": 0.1572,
+      "same_output": false
+    },
+    "local_scalar": {
+      "menu": [
+        "K0",
+        "K4"
+      ],
+      "objective": {
+        "weighted_operating_cost": 124,
+        "weighted_unserved_kwh": 706640,
+        "worst_unserved_kwh": 43040
+      },
+      "runtime_sec": 0.7488,
+      "same_output": false
+    },
+    "no_inspection": {
+      "menu": [
+        "K1",
+        "K4"
+      ],
+      "objective": {
+        "weighted_operating_cost": 96,
+        "weighted_unserved_kwh": 707760,
+        "worst_unserved_kwh": 44960
+      },
+      "runtime_sec": 0.4176,
+      "same_output": false
+    },
+    "optimal": {
+      "weighted_operating_cost": 148,
+      "weighted_unserved_kwh": 703440,
+      "worst_unserved_kwh": 43040
+    },
+    "optimal_menu": [
+      "K0",
+      "K4"
+    ]
+  },
+  "h_endogenous": {
+    "first_feasible": {
+      "menu": [
+        "K0",
+        "K1"
+      ],
+      "objective": {
+        "weighted_operating_cost": 75,
+        "weighted_unserved_kwh": 678240,
+        "worst_unserved_kwh": 49760
+      },
+      "runtime_sec": 0.0586,
+      "same_output": false
+    },
+    "fixed_menu": {
+      "menu": [
+        "K0",
+        "K1"
+      ],
+      "objective": {
+        "weighted_operating_cost": 98,
+        "weighted_unserved_kwh": 658960,
+        "worst_unserved_kwh": 47200
+      },
+      "runtime_sec": 0.1486,
+      "same_output": false
+    },
+    "local_scalar": {
+      "menu": [
+        "K1",
+        "K4"
+      ],
+      "objective": {
+        "weighted_operating_cost": 191,
+        "weighted_unserved_kwh": 617280,
+        "worst_unserved_kwh": 41680
+      },
+      "runtime_sec": 0.7081,
+      "same_output": true
+    },
+    "no_inspection": {
+      "menu": [
+        "K1",
+        "K4"
+      ],
+      "objective": {
+        "weighted_operating_cost": 100,
+        "weighted_unserved_kwh": 646320,
+        "worst_unserved_kwh": 44960
+      },
+      "runtime_sec": 0.3708,
+      "same_output": false
+    },
+    "optimal": {
+      "weighted_operating_cost": 191,
+      "weighted_unserved_kwh": 617280,
+      "worst_unserved_kwh": 41680
+    },
+    "optimal_menu": [
+      "K1",
+      "K4"
+    ]
+  },
+  "h_horizon": {
+    "first_feasible": {
+      "menu": [
+        "K0",
+        "K1"
+      ],
+      "objective": {
+        "weighted_operating_cost": 68,
+        "weighted_unserved_kwh": 802440,
+        "worst_unserved_kwh": 59000
+      },
+      "runtime_sec": 0.0685,
+      "same_output": false
+    },
+    "fixed_menu": {
+      "menu": [
+        "K0",
+        "K1"
+      ],
+      "objective": {
+        "weighted_operating_cost": 62,
+        "weighted_unserved_kwh": 777240,
+        "worst_unserved_kwh": 59000
+      },
+      "runtime_sec": 0.2007,
+      "same_output": false
+    },
+    "local_scalar": {
+      "menu": [
+        "K0",
+        "K4"
+      ],
+      "objective": {
+        "weighted_operating_cost": 190,
+        "weighted_unserved_kwh": 722760,
+        "worst_unserved_kwh": 52120
+      },
+      "runtime_sec": 1.0594,
+      "same_output": false
+    },
+    "no_inspection": {
+      "menu": [
+        "K1",
+        "K4"
+      ],
+      "objective": {
+        "weighted_operating_cost": 140,
+        "weighted_unserved_kwh": 707160,
+        "worst_unserved_kwh": 53880
+      },
+      "runtime_sec": 0.4875,
+      "same_output": false
+    },
+    "optimal": {
+      "weighted_operating_cost": 120,
+      "weighted_unserved_kwh": 724440,
+      "worst_unserved_kwh": 51800
+    },
+    "optimal_menu": [
+      "K0",
+      "K4"
+    ]
+  },
+  "h_menu": {
+    "first_feasible": {
+      "menu": [
+        "K0"
+      ],
+      "objective": {
+        "weighted_operating_cost": 24,
+        "weighted_unserved_kwh": 595520,
+        "worst_unserved_kwh": 49760
+      },
+      "runtime_sec": 0.0345,
+      "same_output": false
+    },
+    "fixed_menu": {
+      "menu": [
+        "K0"
+      ],
+      "objective": {
+        "weighted_operating_cost": 47,
+        "weighted_unserved_kwh": 594080,
+        "worst_unserved_kwh": 49760
+      },
+      "runtime_sec": 0.0509,
+      "same_output": false
+    },
+    "local_scalar": {
+      "menu": [
+        "K4"
+      ],
+      "objective": {
+        "weighted_operating_cost": 56,
+        "weighted_unserved_kwh": 604560,
+        "worst_unserved_kwh": 45920
+      },
+      "runtime_sec": 0.1732,
+      "same_output": true
+    },
+    "no_inspection": {
+      "menu": [
+        "K4"
+      ],
+      "objective": {
+        "weighted_operating_cost": 56,
+        "weighted_unserved_kwh": 604560,
+        "worst_unserved_kwh": 45920
+      },
+      "runtime_sec": 0.0852,
+      "same_output": true
+    },
+    "optimal": {
+      "weighted_operating_cost": 56,
+      "weighted_unserved_kwh": 604560,
+      "worst_unserved_kwh": 45920
+    },
+    "optimal_menu": [
+      "K4"
+    ]
+  },
+  "h_network": {
+    "first_feasible": {
+      "menu": [
+        "K0",
+        "K1"
+      ],
+      "objective": {
+        "weighted_operating_cost": 24,
+        "weighted_unserved_kwh": 656640,
+        "worst_unserved_kwh": 47200
+      },
+      "runtime_sec": 0.0447,
+      "same_output": false
+    },
+    "fixed_menu": {
+      "menu": [
+        "K0",
+        "K1"
+      ],
+      "objective": {
+        "weighted_operating_cost": 4,
+        "weighted_unserved_kwh": 651520,
+        "worst_unserved_kwh": 47200
+      },
+      "runtime_sec": 0.0649,
+      "same_output": false
+    },
+    "local_scalar": {
+      "menu": [
+        "K1",
+        "K4"
+      ],
+      "objective": {
+        "weighted_operating_cost": 75,
+        "weighted_unserved_kwh": 575200,
+        "worst_unserved_kwh": 37840
+      },
+      "runtime_sec": 0.5147,
+      "same_output": true
+    },
+    "no_inspection": {
+      "menu": [
+        "K1",
+        "K4"
+      ],
+      "objective": {
+        "weighted_operating_cost": 32,
+        "weighted_unserved_kwh": 576640,
+        "worst_unserved_kwh": 38560
+      },
+      "runtime_sec": 0.2223,
+      "same_output": false
+    },
+    "optimal": {
+      "weighted_operating_cost": 75,
+      "weighted_unserved_kwh": 575200,
+      "worst_unserved_kwh": 37840
+    },
+    "optimal_menu": [
+      "K1",
+      "K4"
+    ]
+  }
+}

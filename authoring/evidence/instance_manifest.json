@@ -1,0 +1,93 @@
+{
+  "h_combo": {
+    "approved_template_count": 2,
+    "buses": 33,
+    "horizon": 4,
+    "packages_per_stage": [
+      25,
+      25,
+      25,
+      25
+    ],
+    "scenarios": 12,
+    "seed": 4104,
+    "templates": 6,
+    "uncertain_lines": 8
+  },
+  "h_endogenous": {
+    "approved_template_count": 2,
+    "buses": 33,
+    "horizon": 4,
+    "packages_per_stage": [
+      22,
+      22,
+      22,
+      22
+    ],
+    "scenarios": 10,
+    "seed": 4101,
+    "templates": 6,
+    "uncertain_lines": 7
+  },
+  "h_horizon": {
+    "approved_template_count": 2,
+    "buses": 33,
+    "horizon": 5,
+    "packages_per_stage": [
+      20,
+      20,
+      20,
+      20,
+      20
+    ],
+    "scenarios": 9,
+    "seed": 4308,
+    "templates": 6,
+    "uncertain_lines": 7
+  },
+  "h_menu": {
+    "approved_template_count": 1,
+    "buses": 33,
+    "horizon": 4,
+    "packages_per_stage": [
+      23,
+      23,
+      23,
+      23
+    ],
+    "scenarios": 10,
+    "seed": 4102,
+    "templates": 6,
+    "uncertain_lines": 7
+  },
+  "h_network": {
+    "approved_template_count": 2,
+    "buses": 33,
+    "horizon": 4,
+    "packages_per_stage": [
+      24,
+      24,
+      24,
+      24
+    ],
+    "scenarios": 11,
+    "seed": 4103,
+    "templates": 6,
+    "uncertain_lines": 8
+  },
+  "public": {
+    "approved_template_count": 2,
+    "buses": 33,
+    "horizon": 4,
+    "packages_per_stage": [
+      24,
+      24,
+      24,
+      24
+    ],
+    "scenarios": 6,
+    "seed": 3101,
+    "templates": 6,
+    "uncertain_lines": 5
+  }
+}

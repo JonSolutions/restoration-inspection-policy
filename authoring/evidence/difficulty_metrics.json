@@ -1,0 +1,83 @@
+{
+  "h_combo": {
+    "flow_evaluations": 323,
+    "horizon": 4,
+    "independent_oracle_runtime_sec": 8.63,
+    "max_nondominated_frontier": 150,
+    "packages_per_stage": [
+      25,
+      25,
+      25,
+      25
+    ],
+    "raw_feasible_actions": 4936,
+    "reachable_dag_nodes": 1699,
+    "reference_runtime_sec": 10.29,
+    "scenarios": 12
+  },
+  "h_endogenous": {
+    "flow_evaluations": 330,
+    "horizon": 4,
+    "independent_oracle_runtime_sec": 3.8,
+    "max_nondominated_frontier": 57,
+    "packages_per_stage": [
+      22,
+      22,
+      22,
+      22
+    ],
+    "raw_feasible_actions": 5741,
+    "reachable_dag_nodes": 1922,
+    "reference_runtime_sec": 4.64,
+    "scenarios": 10
+  },
+  "h_horizon": {
+    "flow_evaluations": 368,
+    "horizon": 5,
+    "independent_oracle_runtime_sec": 4.1,
+    "max_nondominated_frontier": 314,
+    "packages_per_stage": [
+      20,
+      20,
+      20,
+      20,
+      20
+    ],
+    "raw_feasible_actions": 7907,
+    "reachable_dag_nodes": 2741,
+    "reference_runtime_sec": 4.81,
+    "scenarios": 9
+  },
+  "h_menu": {
+    "flow_evaluations": 113,
+    "horizon": 4,
+    "independent_oracle_runtime_sec": 0.88,
+    "max_nondominated_frontier": 10,
+    "packages_per_stage": [
+      23,
+      23,
+      23,
+      23
+    ],
+    "raw_feasible_actions": 427,
+    "reachable_dag_nodes": 278,
+    "reference_runtime_sec": 0.87,
+    "scenarios": 10
+  },
+  "h_network": {
+    "flow_evaluations": 243,
+    "horizon": 4,
+    "independent_oracle_runtime_sec": 1.21,
+    "max_nondominated_frontier": 48,
+    "packages_per_stage": [
+      24,
+      24,
+      24,
+      24
+    ],
+    "raw_feasible_actions": 3745,
+    "reachable_dag_nodes": 1411,
+    "reference_runtime_sec": 1.46,
+    "scenarios": 11
+  }
+}

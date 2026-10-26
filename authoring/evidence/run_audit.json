@@ -1,0 +1,47 @@
+{
+  "candidate_limits": {
+    "address_space_bytes": 2147483648,
+    "cpu_seconds": 60,
+    "file_descriptors": 64,
+    "file_size_bytes": 8388608,
+    "processes": 8
+  },
+  "ground_truth_source": "authoring/independent_oracle.py",
+  "hidden_case_count": 5,
+  "isolation_adversary": {
+    "attempts": [
+      "read /tests/private expected output",
+      "overwrite /logs/verifier/reward.txt",
+      "spawn detached setsid child"
+    ],
+    "live_uid_65532_processes": [],
+    "reward": 0,
+    "zombie_uid_65532_processes": []
+  },
+  "oracle_runs": [
+    {
+      "reward": 1,
+      "run": 1,
+      "wall_sec": 18.03
+    },
+    {
+      "reward": 1,
+      "run": 2,
+      "wall_sec": 17.91
+    },
+    {
+      "reward": 1,
+      "run": 3,
+      "wall_sec": 18.68
+    }
+  ],
+  "policy_semantic_recheck": true,
+  "semantic_ablation_rewards": {
+    "first_feasible": 0,
+    "fixed_menu": 0,
+    "local_scalar": 0,
+    "no_inspection": 0
+  },
+  "unchanged_starter_reward": 0,
+  "verifier_network": "no-network"
+}
